@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import { Space_Grotesk, Inter } from "next/font/google";
-import { GoogleAnalytics } from "@next/third-parties/google";
 import "./globals.css";
 import AuroraBackground from "@/components/AuroraBackground";
 import Header from "@/components/Header";
@@ -80,6 +79,13 @@ const themeScript = `
 })();
 `;
 
+const gtagScript = `
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-EERYZW7CT0');
+`;
+
 export default function RootLayout({
   children,
 }: Readonly<{
@@ -92,6 +98,8 @@ export default function RootLayout({
       suppressHydrationWarning
     >
       <head>
+        <script async src="https://www.googletagmanager.com/gtag/js?id=G-EERYZW7CT0" />
+        <script dangerouslySetInnerHTML={{ __html: gtagScript }} />
         <script dangerouslySetInnerHTML={{ __html: themeScript }} />
       </head>
       <body className="min-h-full flex flex-col">
@@ -100,7 +108,6 @@ export default function RootLayout({
         <main className="flex-1">{children}</main>
         <Footer />
       </body>
-      <GoogleAnalytics gaId="G-EERYZW7CT0" />
     </html>
   );
 }
