@@ -41,7 +41,7 @@ export default async function QuestionPage({ params }: QuestionPageProps) {
 
   const cat = CATEGORY_MAP[question.category];
   const related = getRelatedQuestions(question, 6);
-  const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "https://www.wouldyourather.game";
+  const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "https://www.noboredom.live";
   const pageUrl = `${siteUrl}/would-you-rather/${question.slug}`;
   const title = `Would you rather ${question.optionA} or ${question.optionB}?`;
 

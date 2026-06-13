@@ -35,7 +35,7 @@ export default async function CategoryPage({ params }: CategoryPageProps) {
   if (!cat) notFound();
 
   const questions = getQuestionsByCategory(cat.id);
-  const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "https://www.wouldyourather.game";
+  const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "https://www.noboredom.live";
 
   const jsonLd = {
     "@context": "https://schema.org",

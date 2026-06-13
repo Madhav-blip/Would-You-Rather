@@ -36,7 +36,7 @@ const FAQ = [
 
 export default function Home() {
   const totalVotes = QUESTIONS.reduce((sum, q) => sum + q.votesA + q.votesB, 0);
-  const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "https://www.wouldyourather.game";
+  const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "https://www.noboredom.live";
 
   const jsonLd = {
     "@context": "https://schema.org",

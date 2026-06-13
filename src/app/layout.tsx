@@ -16,7 +16,7 @@ const inter = Inter({
   subsets: ["latin"],
 });
 
-const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? "https://www.wouldyourather.game";
+const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? "https://www.noboredom.live";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
