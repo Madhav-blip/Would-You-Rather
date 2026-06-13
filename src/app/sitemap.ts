@@ -2,7 +2,7 @@ import type { MetadataRoute } from "next";
 import { CATEGORIES } from "@/data/categories";
 import { QUESTIONS } from "@/data/questions";
 
-const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? "https://www.wouldyourather.game";
+const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? "https://www.noboredom.live";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const staticRoutes: MetadataRoute.Sitemap = [
